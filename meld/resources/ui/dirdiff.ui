@@ -22,6 +22,7 @@
               <object class="GtkBox">
                 <property name="visible">True</property>
                 <property name="orientation">horizontal</property>
+                <property name="hexpand">True</property>
                 <style>
                   <class name="linked"/>
                 </style>
@@ -41,7 +42,12 @@
                     <property name="visible">True</property>
                     <property name="can_focus">False</property>
                     <property name="label" translatable="yes">Folder 1</property>
+                    <property name="hexpand">True</property>
                   </object>
+                  <packing>
+                    <property name="expand">True</property>
+                    <property name="fill">True</property>
+                  </packing>
                 </child>
               </object>
             </child>
@@ -62,6 +68,7 @@
               <object class="GtkBox">
                 <property name="visible">True</property>
                 <property name="orientation">horizontal</property>
+                <property name="hexpand">True</property>
                 <style>
                   <class name="linked"/>
                 </style>
@@ -81,7 +88,12 @@
                     <property name="visible">True</property>
                     <property name="can_focus">False</property>
                     <property name="label" translatable="yes">Folder 2</property>
+                    <property name="hexpand">True</property>
                   </object>
+                  <packing>
+                    <property name="expand">True</property>
+                    <property name="fill">True</property>
+                  </packing>
                 </child>
               </object>
             </child>
@@ -102,6 +114,7 @@
               <object class="GtkBox">
                 <property name="visible">True</property>
                 <property name="orientation">horizontal</property>
+                <property name="hexpand">True</property>
                 <style>
                   <class name="linked"/>
                 </style>
@@ -121,7 +134,12 @@
                     <property name="visible">True</property>
                     <property name="can_focus">False</property>
                     <property name="label" translatable="yes">Folder 3</property>
+                    <property name="hexpand">True</property>
                   </object>
+                  <packing>
+                    <property name="expand">True</property>
+                    <property name="fill">True</property>
+                  </packing>
                 </child>
               </object>
             </child>
